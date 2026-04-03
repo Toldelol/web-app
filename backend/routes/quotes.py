@@ -10,7 +10,7 @@ router = APIRouter()
 
 @router.post("/", response_model=Quote, status_code=status.HTTP_201_CREATED)
 def create_quote(quote: QuoteCreate, db: Session = Depends(get_db)):
-    db_quote = QuoteModel(**quote.dict())
+    db_quote = QuoteModel(**quote.model_dump())
     db.add(db_quote)
     db.commit()
     db.refresh(db_quote)
@@ -33,7 +33,7 @@ def update_quote(quote_id: int, quote_update: QuoteUpdate, db: Session = Depends
     if db_quote is None:
         raise HTTPException(status_code=404, detail="Quote not found")
     
-    update_data = quote_update.dict(exclude_unset=True)
+    update_data = quote_update.model_dump(exclude_unset=True)
     for key, value in update_data.items():
         setattr(db_quote, key, value)
     
