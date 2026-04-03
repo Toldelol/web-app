@@ -36,12 +36,12 @@ function QuoteForm({ onSubmit, initialData, onCancel }) {
       author: formData.author,
       origin: formData.origin,
       category: formData.category || null,
-      year: formData.year ? parseInt(formData.year) : null
+      year: formData.year.trim() || null     // ÄNDRAT: ingen parseInt längre
     }
 
     onSubmit(dataToSend)
     
-    // Rensa formuläret om det inte är uppdatering
+    // Rensa formuläret om det inte är en uppdatering
     if (!initialData) {
       setFormData({ text: '', author: '', origin: '', category: '', year: '' })
     }
@@ -92,9 +92,9 @@ function QuoteForm({ onSubmit, initialData, onCancel }) {
         />
         
         <input
-          type="text"                    // ÄNDRAT från "number" till "text"
+          type="text"
           name="year"
-          placeholder="År (t.ex. 500 BC, ca 300 f.Kr., före Kristus)"
+          placeholder="År (t.ex. 170, 500 BC, ca 300 f.Kr., före Kristus)"
           value={formData.year}
           onChange={handleChange}
           style={{ width: '100%', marginBottom: '10px', padding: '8px' }}
