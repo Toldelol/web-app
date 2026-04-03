@@ -92,9 +92,9 @@ function QuoteForm({ onSubmit, initialData, onCancel }) {
         />
         
         <input
-          type="number"
+          type="text"                    // ÄNDRAT från "number" till "text"
           name="year"
-          placeholder="År (t.ex. 170)"
+          placeholder="År (t.ex. 500 BC, ca 300 f.Kr., före Kristus)"
           value={formData.year}
           onChange={handleChange}
           style={{ width: '100%', marginBottom: '10px', padding: '8px' }}

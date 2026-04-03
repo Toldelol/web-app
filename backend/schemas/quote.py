@@ -6,7 +6,7 @@ class QuoteBase(BaseModel):
     author: str
     origin: str
     category: Optional[str] = None
-    year: Optional[int] = None
+    year: Optional[str] = None          # ÄNDRAT från int till str
 
 class QuoteCreate(QuoteBase):
     pass
@@ -16,7 +16,7 @@ class QuoteUpdate(BaseModel):
     author: Optional[str] = None
     origin: Optional[str] = None
     category: Optional[str] = None
-    year: Optional[int] = None
+    year: Optional[str] = None          # ÄNDRAT från int till str
 
 class Quote(QuoteBase):
     id: int

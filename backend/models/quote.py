@@ -11,4 +11,4 @@ class Quote(Base):
     author = Column(String(100), nullable=False)
     origin = Column(String(100), nullable=False)
     category = Column(String(50))
-    year = Column(Integer)
+    year = Column(String(50))          # ÄNDRAT från Integer till String
