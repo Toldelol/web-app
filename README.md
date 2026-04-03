@@ -18,32 +18,6 @@ Projektet är byggt i försök enligt kurskraven och innehåller full CRUD-funkt
 
 ---
 
-## Projektstruktur
-
-```plaintext
-quotes-app/
-├── backend/                          # FastAPI backend
-│   ├── app.py                        # Huvudfil
-│   ├── models/
-│   │   └── quote.py                  # SQLAlchemy modell
-│   ├── schemas/
-│   │   └── quote.py                  # Pydantic schemas
-│   ├── routes/
-│   │   └── quotes.py                 # Alla CRUD-endpoints
-│   └── requirements.txt
-│
-├── frontend/                         # React + Vite frontend
-│   └── src/
-│       ├── App.jsx
-│       └── components/
-│           ├── QuoteForm.jsx
-│           └── QuoteList.jsx
-│
-├── README.md
-└── .gitignore
-
----
-
 ## Installation
 
 ### Backend
@@ -99,3 +73,27 @@ Swagger UI: http://127.0.0.1:8000/docs
 ## Funktioner
 
 - Lägg till, visa, redigera och ta bort citat
+
+## Projektstruktur
+
+```plaintext
+quotes-app/
+├── backend/                          # FastAPI backend
+│   ├── app.py                        # Huvudfil
+│   ├── models/
+│   │   └── quote.py                  # SQLAlchemy modell
+│   ├── schemas/
+│   │   └── quote.py                  # Pydantic schemas
+│   ├── routes/
+│   │   └── quotes.py                 # Alla CRUD-endpoints
+│   └── requirements.txt
+│
+├── frontend/                         # React + Vite frontend
+│   └── src/
+│       ├── App.jsx
+│       └── components/
+│           ├── QuoteForm.jsx
+│           └── QuoteList.jsx
+│
+├── README.md
+└── .gitignore
