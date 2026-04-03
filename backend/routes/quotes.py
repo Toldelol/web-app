@@ -2,9 +2,9 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from typing import List
 
-from ..models.quote import Quote as QuoteModel
-from ..schemas.quote import Quote, QuoteCreate, QuoteUpdate
-from ..app import get_db
+from models.quote import Quote as QuoteModel
+from schemas.quote import Quote, QuoteCreate, QuoteUpdate
+from app import get_db
 
 router = APIRouter()
 

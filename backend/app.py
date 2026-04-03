@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
-from .models.quote import Base
+from models.quote import Base
 
 SQLALCHEMY_DATABASE_URL = "sqlite:///./quotes.db"
 
@@ -33,7 +33,7 @@ def get_db():
     finally:
         db.close()
 
-from .routes.quotes import router as quotes_router
+from routes.quotes import router as quotes_router
 app.include_router(quotes_router, prefix="/quotes", tags=["quotes"])
 
 @app.get("/")
