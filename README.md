@@ -21,18 +21,58 @@ Projektet är byggt i försök enligt kurskraven och innehåller full CRUD-funkt
 ## Projektstruktur
 
 quotes-app/
-├── backend/          # FastAPI backend
+├── backend/
 │   ├── app.py
-│   ├── models/
-│   ├── schemas/
-│   ├── routes/
-│   ├── venv/
-│   └── quotes.db
-├── frontend/         # React frontend
-│   ├── src/
-│   └── package.json
+│   ├── models/quote.py
+│   ├── schemas/quote.py
+│   └── routes/quotes.py
+├── frontend/
 ├── README.md
 └── .gitignore
+
+---
+
+## Installation
+
+### Backend
+
+I git bash
+
+cd backend
+
+python -m venv venv
+
+source venv/Scripts/activate   (på Mac/Linux: source venv/bin/activate)
+
+pip install -r requirements.txt
+
+### Frontend
+
+cd frontend
+
+npm install
+
+### Starta applikationen
+
+## Starta backend
+
+cd backend
+
+source venv/Scripts/activate   (på Mac/Linux: source venv/bin/activate)
+
+uvicorn app:app --reload --port 8000
+
+## Starta frontend
+
+cd frontend
+
+npm run dev
+
+## URL
+
+Backend: http://127.0.0.1:8000
+
+Frontend: http://localhost:5173
 
 
 ## Endpoints
@@ -42,36 +82,8 @@ quotes-app/
 - PUT /quotes/{id}
 - DELETE /quotes/{id}
 
----
+Swagger UI: http://127.0.0.1:8000/docs
 
-## Starta applikationen
+## Funktioner
 
-### 1. Starta Backend
-
-I git bash:
-
-cd backend
-
-python -m venv venv
-
-source venv/Scripts/activate
-
-# Eller på Mac/Linux: source venv/bin/activate
-
-pip install -r requirements.txt
-
-uvicorn app:app --reload --port 8000
-
-
-Backend kommer att köras på: http://127.0.0.1:8000
-
-### 2. Starta Frontend (I ett nytt fönster)
-
-cd frontend
-
-npm install
-
-npm run dev
-
-Frontend kommer att köras på: http://localhost:5173
-
+- Lägg till, visa, redigera och ta bort citat
