@@ -21,12 +21,24 @@ Projektet är byggt i försök enligt kurskraven och innehåller full CRUD-funkt
 ## Projektstruktur
 
 quotes-app/
-├── backend/
-│   ├── app.py
-│   ├── models/quote.py
-│   ├── schemas/quote.py
-│   └── routes/quotes.py
-├── frontend/
+├── backend/                          # FastAPI backend
+│   ├── app.py                        # Huvudfil
+│   ├── models/
+│   │   └── quote.py                  # SQLAlchemy modell
+│   ├── schemas/
+│   │   └── quote.py                  # Pydantic schemas
+│   ├── routes/
+│   │   └── quotes.py                 # Alla CRUD-endpoints
+│   └── requirements.txt
+│
+├── frontend/                         # React frontend
+│   ├── src/
+│   │   ├── App.jsx
+│   │   └── components/
+│   │       ├── QuoteForm.jsx
+│   │       └── QuoteList.jsx
+│   └── package.json
+│
 ├── README.md
 └── .gitignore
 
@@ -52,9 +64,9 @@ cd frontend
 
 npm install
 
-### Starta applikationen
+## Starta applikationen
 
-## Starta backend
+### Starta backend
 
 cd backend
 
@@ -62,7 +74,7 @@ source venv/Scripts/activate   (på Mac/Linux: source venv/bin/activate)
 
 uvicorn app:app --reload --port 8000
 
-## Starta frontend
+### Starta frontend
 
 cd frontend
 
