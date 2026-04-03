@@ -35,6 +35,13 @@ quotes-app/
 └── .gitignore
 
 
+## Endpoints
+- POST /quotes
+- GET /quotes
+- GET /quotes/{id}
+- PUT /quotes/{id}
+- DELETE /quotes/{id}
+
 ---
 
 ## Starta applikationen
@@ -44,10 +51,15 @@ quotes-app/
 I git bash:
 
 cd backend
+
 python -m venv venv
+
 source venv/Scripts/activate
+
 # Eller på Mac/Linux: source venv/bin/activate
+
 pip install -r requirements.txt
+
 uvicorn app:app --reload --port 8000
 
 
@@ -56,7 +68,9 @@ Backend kommer att köras på: http://127.0.0.1:8000
 ### 2. Starta Frontend (I ett nytt fönster)
 
 cd frontend
+
 npm install
+
 npm run dev
 
 Frontend kommer att köras på: http://localhost:5173
