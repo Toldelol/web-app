@@ -20,6 +20,7 @@ Projektet är byggt i försök enligt kurskraven och innehåller full CRUD-funkt
 
 ## Projektstruktur
 
+```plaintext
 quotes-app/
 ├── backend/                          # FastAPI backend
 │   ├── app.py                        # Huvudfil
@@ -31,13 +32,12 @@ quotes-app/
 │   │   └── quotes.py                 # Alla CRUD-endpoints
 │   └── requirements.txt
 │
-├── frontend/                         # React frontend
-│   ├── src/
-│   │   ├── App.jsx
-│   │   └── components/
-│   │       ├── QuoteForm.jsx
-│   │       └── QuoteList.jsx
-│   └── package.json
+├── frontend/                         # React + Vite frontend
+│   └── src/
+│       ├── App.jsx
+│       └── components/
+│           ├── QuoteForm.jsx
+│           └── QuoteList.jsx
 │
 ├── README.md
 └── .gitignore
